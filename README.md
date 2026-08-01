@@ -97,7 +97,7 @@ The interactive Tableau dashboard summarizes the key findings through KPI cards,
 
 ### Dashboard Preview
 
-![Global Environmental Sustainability Dashboard](images/dashboard.png)
+![Global Environmental Sustainability Dashboard](images/Dashboard.png)
 
 ---
 
@@ -134,7 +134,7 @@ Global_Environmental_Sustainability_Analysis/
 │   └── Environmental_Sustainability_Analysis_2020.twbx
 │
 ├── images/
-│   └── dashboard.png
+│   └── Dashboard.png
 ├── output/
 ├── docs/
 │   ├── project_charter.md
